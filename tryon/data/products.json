@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 08:43",
+ "updated": "2026-11-30 09:23",
  "products": [
   {
    "id": "UQ_469871",
@@ -2442,6 +2442,12 @@
      "code": "18",
      "img": "img/GU_361609_18.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361609/chip/goods_18_361609_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "64",
+     "img": "img/GU_361609_64.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361609/chip/goods_64_361609_chip.jpg",
      "src": "flat"
     },
     {

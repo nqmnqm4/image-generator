@@ -1722,7 +1722,8 @@
   },
   "src": {
    "18": "flat",
-   "01": "flat"
+   "01": "flat",
+   "64": "flat"
   },
   "modelCm": 170.0,
   "modelSize": "M"
