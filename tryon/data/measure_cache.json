@@ -3026,5 +3026,14 @@
   },
   "modelCm": 170.0,
   "modelSize": "M"
+ },
+ "UQ_483286": {
+  "v": 2,
+  "meas": null,
+  "src": {
+   "69": "model"
+  },
+  "modelCm": 173.0,
+  "modelSize": "M"
  }
 }
