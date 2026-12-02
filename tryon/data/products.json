@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 17:35",
+ "updated": "2026-12-03 00:11",
  "products": [
   {
    "id": "UQ_469871",
@@ -1131,6 +1131,12 @@
    "modelSize": "M",
    "colors": [
     {
+     "code": "69",
+     "img": "img/UQ_489100_69.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/489100/chip/goods_69_489100_chip.jpg",
+     "src": "flat"
+    },
+    {
      "code": "08",
      "img": "img/UQ_489100_08.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/489100/chip/goods_08_489100_chip.jpg",
@@ -1645,33 +1651,6 @@
      "img": "img/UQ_491207_39.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/491207/chip/goods_39_491207_chip.jpg",
      "src": "flat"
-    },
-    {
-     "code": "03",
-     "img": "img/UQ_491207_03.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/491207/chip/goods_03_491207_chip.jpg",
-     "src": "model"
-    }
-   ]
-  },
-  {
-   "id": "UQ_483286",
-   "brand": "UQ",
-   "brandLabel": "UNIQLO",
-   "name": "クレープジャージーナロースカート",
-   "kind": "bottom",
-   "category": "スカート・ワンピース",
-   "price": 990,
-   "url": "https://www.uniqlo.com/jp/ja/products/E483286-000/00",
-   "meas": null,
-   "modelCm": 173.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "69",
-     "img": "img/UQ_483286_69.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/483286/chip/goods_69_483286_chip.jpg",
-     "src": "model"
     }
    ]
   },
@@ -1773,6 +1752,42 @@
      "code": "68",
      "img": "img/UQ_487352_68.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487352/chip/goods_68_487352_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
+   "id": "UQ_492483",
+   "brand": "UQ",
+   "brandLabel": "UNIQLO",
+   "name": "フリーススカート",
+   "kind": "bottom",
+   "category": "スカート・ワンピース",
+   "price": 3990,
+   "url": "https://www.uniqlo.com/jp/ja/products/E492483-000/00",
+   "meas": {
+    "topFrac": 0.4416,
+    "hemFrac": 0.7564
+   },
+   "modelCm": 169.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "69",
+     "img": "img/UQ_492483_69.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/492483/chip/goods_69_492483_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "07",
+     "img": "img/UQ_492483_07.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/492483/chip/goods_07_492483_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "09",
+     "img": "img/UQ_492483_09.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/492483/chip/goods_09_492483_chip.jpg",
      "src": "flat"
     }
    ]
@@ -2918,51 +2933,6 @@
    ]
   },
   {
-   "id": "GU_361365",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "スムーススウェットパーカ",
-   "kind": "top",
-   "category": "スウェット",
-   "price": 2990,
-   "url": "https://www.gu-global.com/jp/ja/products/E361365-000/00",
-   "meas": null,
-   "modelCm": 173.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "18",
-     "img": "img/GU_361365_18.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361365/chip/goods_18_361365_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "69",
-     "img": "img/GU_361365_69.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361365/chip/goods_69_361365_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "00",
-     "img": "img/GU_361365_00.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361365/chip/goods_00_361365_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "03",
-     "img": "img/GU_361365_03.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361365/chip/goods_03_361365_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "09",
-     "img": "img/GU_361365_09.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361365/chip/goods_09_361365_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
    "id": "GU_360456",
    "brand": "GU",
    "brandLabel": "GU",
@@ -3003,6 +2973,51 @@
      "code": "09",
      "img": "img/GU_360456_09.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360456/chip/goods_09_360456_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
+   "id": "GU_361365",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "スムーススウェットパーカ",
+   "kind": "top",
+   "category": "スウェット",
+   "price": 2990,
+   "url": "https://www.gu-global.com/jp/ja/products/E361365-000/00",
+   "meas": null,
+   "modelCm": 173.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "18",
+     "img": "img/GU_361365_18.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361365/chip/goods_18_361365_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "69",
+     "img": "img/GU_361365_69.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361365/chip/goods_69_361365_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "00",
+     "img": "img/GU_361365_00.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361365/chip/goods_00_361365_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "03",
+     "img": "img/GU_361365_03.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361365/chip/goods_03_361365_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "09",
+     "img": "img/GU_361365_09.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361365/chip/goods_09_361365_chip.jpg",
      "src": "flat"
     }
    ]
