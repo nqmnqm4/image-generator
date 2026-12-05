@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 04:35",
+ "updated": "2026-12-05 10:02",
  "products": [
   {
    "id": "UQ_469871",
@@ -494,12 +494,6 @@
    "modelCm": 176.0,
    "modelSize": "L",
    "colors": [
-    {
-     "code": "16",
-     "img": "img/UQ_489508_16.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/489508/chip/goods_16_489508_chip.jpg",
-     "src": "flat"
-    },
     {
      "code": "64",
      "img": "img/UQ_489508_64.webp",
@@ -2045,51 +2039,6 @@
    ]
   },
   {
-   "id": "GU_360549",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "パフィータッチニットクルーネックカーディガン",
-   "kind": "top",
-   "category": "ニット",
-   "price": 2990,
-   "url": "https://www.gu-global.com/jp/ja/products/E360549-000/00",
-   "meas": null,
-   "modelCm": 169.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "27",
-     "img": "img/GU_360549_27.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360549/chip/goods_27_360549_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "31",
-     "img": "img/GU_360549_31.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360549/chip/goods_31_360549_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "38",
-     "img": "img/GU_360549_38.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360549/chip/goods_38_360549_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "53",
-     "img": "img/GU_360549_53.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360549/chip/goods_53_360549_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "08",
-     "img": "img/GU_360549_08.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360549/chip/goods_08_360549_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
    "id": "GU_360805",
    "brand": "GU",
    "brandLabel": "GU",
@@ -2130,6 +2079,51 @@
      "code": "08",
      "img": "img/GU_360805_08.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360805/chip/goods_08_360805_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
+   "id": "GU_360549",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "パフィータッチニットクルーネックカーディガン",
+   "kind": "top",
+   "category": "ニット",
+   "price": 2990,
+   "url": "https://www.gu-global.com/jp/ja/products/E360549-000/00",
+   "meas": null,
+   "modelCm": 169.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "27",
+     "img": "img/GU_360549_27.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360549/chip/goods_27_360549_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "31",
+     "img": "img/GU_360549_31.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360549/chip/goods_31_360549_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "38",
+     "img": "img/GU_360549_38.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360549/chip/goods_38_360549_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "53",
+     "img": "img/GU_360549_53.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360549/chip/goods_53_360549_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "08",
+     "img": "img/GU_360549_08.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360549/chip/goods_08_360549_chip.jpg",
      "src": "flat"
     }
    ]
