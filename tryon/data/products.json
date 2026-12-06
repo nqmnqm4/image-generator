@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 10:02",
+ "updated": "2026-12-06 09:11",
  "products": [
   {
    "id": "UQ_469871",
@@ -1161,12 +1161,6 @@
      "code": "69",
      "img": "img/UQ_485307_69.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/485307/chip/goods_69_485307_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "01",
-     "img": "img/UQ_485307_01.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/485307/chip/goods_01_485307_chip.jpg",
      "src": "flat"
     }
    ]
@@ -2832,12 +2826,6 @@
      "code": "03",
      "img": "img/GU_358273_03.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/358273/chip/goods_03_358273_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "09",
-     "img": "img/GU_358273_09.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/358273/chip/goods_09_358273_chip.jpg",
      "src": "flat"
     }
    ]
