@@ -1078,7 +1078,8 @@
    "03": "flat",
    "08": "flat",
    "09": "flat",
-   "69": "flat"
+   "69": "flat",
+   "62": "model"
   },
   "modelCm": 170.0,
   "modelSize": "M"
@@ -1709,7 +1710,8 @@
    "18": "flat",
    "30": "flat",
    "38": "flat",
-   "52": "flat"
+   "52": "flat",
+   "51": "flat"
   },
   "modelCm": 175.0,
   "modelSize": "M"
@@ -1778,7 +1780,8 @@
    "32": "flat",
    "34": "flat",
    "58": "flat",
-   "62": "flat"
+   "62": "flat",
+   "66": "flat"
   },
   "modelCm": 175.0,
   "modelSize": "M"
@@ -2062,7 +2065,9 @@
    "69": "flat",
    "71": "flat",
    "06": "model",
-   "09": "flat"
+   "09": "flat",
+   "11": "flat",
+   "38": "flat"
   },
   "modelCm": 170.0,
   "modelSize": "M"
@@ -3008,7 +3013,9 @@
   "src": {
    "33": "flat",
    "57": "flat",
-   "09": "flat"
+   "09": "flat",
+   "39": "flat",
+   "69": "flat"
   },
   "modelCm": 175.0,
   "modelSize": "M"
@@ -3034,6 +3041,63 @@
    "69": "model"
   },
   "modelCm": 173.0,
+  "modelSize": "M"
+ },
+ "GU_364061": {
+  "v": 2,
+  "meas": {
+   "topFrac": 0.1798,
+   "hemFrac": 0.4571
+  },
+  "src": {
+   "10": "flat",
+   "50": "flat",
+   "69": "flat",
+   "01": "flat",
+   "09": "flat"
+  },
+  "modelCm": 171.0,
+  "modelSize": "M"
+ },
+ "GU_361872": {
+  "v": 2,
+  "meas": null,
+  "src": {
+   "10": "flat",
+   "30": "flat",
+   "60": "flat",
+   "03": "flat",
+   "09": "flat"
+  },
+  "modelCm": 170.0,
+  "modelSize": "M"
+ },
+ "GU_362074": {
+  "v": 2,
+  "meas": {
+   "topFrac": 0.1468,
+   "hemFrac": 0.4819
+  },
+  "src": {
+   "65": "flat",
+   "01": "flat",
+   "09": "flat"
+  },
+  "modelCm": 175.0,
+  "modelSize": "M"
+ },
+ "GU_362774": {
+  "v": 2,
+  "meas": {
+   "topFrac": 0.1582,
+   "hemFrac": 0.4895
+  },
+  "src": {
+   "11": "flat",
+   "41": "flat",
+   "61": "flat"
+  },
+  "modelCm": 170.0,
   "modelSize": "M"
  }
 }

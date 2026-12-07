@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 09:11",
+ "updated": "2026-12-07 09:24",
  "products": [
   {
    "id": "UQ_469871",
@@ -15,9 +15,21 @@
    "modelSize": "M",
    "colors": [
     {
+     "code": "11",
+     "img": "img/UQ_469871_11.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469871/chip/goods_11_469871_chip.jpg",
+     "src": "flat"
+    },
+    {
      "code": "30",
      "img": "img/UQ_469871_30.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469871/chip/goods_30_469871_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "38",
+     "img": "img/UQ_469871_38.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469871/chip/goods_38_469871_chip.jpg",
      "src": "flat"
     },
     {
@@ -36,18 +48,6 @@
      "code": "71",
      "img": "img/UQ_469871_71.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469871/chip/goods_71_469871_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "06",
-     "img": "img/UQ_469871_06.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469871/chip/goods_06_469871_chip.jpg",
-     "src": "model"
-    },
-    {
-     "code": "09",
-     "img": "img/UQ_469871_09.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469871/chip/goods_09_469871_chip.jpg",
      "src": "flat"
     }
    ]
@@ -363,9 +363,21 @@
      "src": "flat"
     },
     {
+     "code": "39",
+     "img": "img/UQ_486614_39.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486614/chip/goods_39_486614_chip.jpg",
+     "src": "flat"
+    },
+    {
      "code": "57",
      "img": "img/UQ_486614_57.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486614/chip/goods_57_486614_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "69",
+     "img": "img/UQ_486614_69.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486614/chip/goods_69_486614_chip.jpg",
      "src": "flat"
     },
     {
@@ -428,12 +440,6 @@
    "modelCm": 176.0,
    "modelSize": "L",
    "colors": [
-    {
-     "code": "12",
-     "img": "img/UQ_489406_12.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/489406/chip/goods_12_489406_chip.jpg",
-     "src": "flat"
-    },
     {
      "code": "30",
      "img": "img/UQ_489406_30.webp",
@@ -1059,12 +1065,6 @@
      "src": "flat"
     },
     {
-     "code": "34",
-     "img": "img/UQ_469411_34.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469411/chip/goods_34_469411_chip.jpg",
-     "src": "flat"
-    },
-    {
      "code": "58",
      "img": "img/UQ_469411_58.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469411/chip/goods_58_469411_chip.jpg",
@@ -1074,6 +1074,12 @@
      "code": "62",
      "img": "img/UQ_469411_62.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469411/chip/goods_62_469411_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "66",
+     "img": "img/UQ_469411_66.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469411/chip/goods_66_469411_chip.jpg",
      "src": "flat"
     }
    ]
@@ -2333,6 +2339,54 @@
    ]
   },
   {
+   "id": "GU_364061",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "レースシアーT(長袖)",
+   "kind": "top",
+   "category": "Tシャツ",
+   "price": 1290,
+   "url": "https://www.gu-global.com/jp/ja/products/E364061-000/00",
+   "meas": {
+    "topFrac": 0.1798,
+    "hemFrac": 0.4571
+   },
+   "modelCm": 171.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "10",
+     "img": "img/GU_364061_10.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364061/chip/goods_10_364061_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "50",
+     "img": "img/GU_364061_50.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364061/chip/goods_50_364061_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "69",
+     "img": "img/GU_364061_69.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364061/chip/goods_69_364061_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "01",
+     "img": "img/GU_364061_01.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364061/chip/goods_01_364061_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "09",
+     "img": "img/GU_364061_09.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/364061/chip/goods_09_364061_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
    "id": "GU_358176",
    "brand": "GU",
    "brandLabel": "GU",
@@ -2376,9 +2430,9 @@
      "src": "flat"
     },
     {
-     "code": "52",
-     "img": "img/GU_358176_52.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/358176/chip/goods_52_358176_chip.jpg",
+     "code": "51",
+     "img": "img/GU_358176_51.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/358176/chip/goods_51_358176_chip.jpg",
      "src": "flat"
     }
    ]
@@ -2651,36 +2705,6 @@
    ]
   },
   {
-   "id": "GU_361842",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "ウォームリブ2ピースT(12分袖) by rokh",
-   "kind": "top",
-   "category": "Tシャツ",
-   "price": 1290,
-   "url": "https://www.gu-global.com/jp/ja/products/E361842-000/00",
-   "meas": {
-    "topFrac": 0.1623,
-    "hemFrac": 0.5148
-   },
-   "modelCm": 171.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "01",
-     "img": "img/GU_361842_01.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361842/chip/goods_01_361842_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "03",
-     "img": "img/GU_361842_03.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361842/chip/goods_03_361842_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
    "id": "GU_361685",
    "brand": "GU",
    "brandLabel": "GU",
@@ -2804,6 +2828,51 @@
    ]
   },
   {
+   "id": "GU_361872",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "スムーススウェットボリュームスリーブパーカ",
+   "kind": "top",
+   "category": "スウェット",
+   "price": 2990,
+   "url": "https://www.gu-global.com/jp/ja/products/E361872-000/00",
+   "meas": null,
+   "modelCm": 170.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "10",
+     "img": "img/GU_361872_10.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361872/chip/goods_10_361872_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "30",
+     "img": "img/GU_361872_30.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361872/chip/goods_30_361872_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "60",
+     "img": "img/GU_361872_60.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361872/chip/goods_60_361872_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "03",
+     "img": "img/GU_361872_03.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361872/chip/goods_03_361872_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "09",
+     "img": "img/GU_361872_09.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361872/chip/goods_09_361872_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
    "id": "GU_358273",
    "brand": "GU",
    "brandLabel": "GU",
@@ -2826,6 +2895,12 @@
      "code": "03",
      "img": "img/GU_358273_03.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/358273/chip/goods_03_358273_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "09",
+     "img": "img/GU_358273_09.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/358273/chip/goods_09_358273_chip.jpg",
      "src": "flat"
     }
    ]
@@ -2946,6 +3021,12 @@
      "src": "flat"
     },
     {
+     "code": "62",
+     "img": "img/GU_360456_62.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360456/chip/goods_62_360456_chip.jpg",
+     "src": "model"
+    },
+    {
      "code": "69",
      "img": "img/GU_360456_69.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360456/chip/goods_69_360456_chip.jpg",
@@ -2972,46 +3053,73 @@
    ]
   },
   {
-   "id": "GU_361365",
+   "id": "GU_362074",
    "brand": "GU",
    "brandLabel": "GU",
-   "name": "スムーススウェットパーカ",
+   "name": "ドルマンスリーブシャツ(2027年度春商品)",
    "kind": "top",
-   "category": "スウェット",
+   "category": "シャツ・ブラウス",
    "price": 2990,
-   "url": "https://www.gu-global.com/jp/ja/products/E361365-000/00",
-   "meas": null,
-   "modelCm": 173.0,
+   "url": "https://www.gu-global.com/jp/ja/products/E362074-000/00",
+   "meas": {
+    "topFrac": 0.1468,
+    "hemFrac": 0.4819
+   },
+   "modelCm": 175.0,
    "modelSize": "M",
    "colors": [
     {
-     "code": "18",
-     "img": "img/GU_361365_18.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361365/chip/goods_18_361365_chip.jpg",
+     "code": "65",
+     "img": "img/GU_362074_65.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362074/chip/goods_65_362074_chip.jpg",
      "src": "flat"
     },
     {
-     "code": "69",
-     "img": "img/GU_361365_69.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361365/chip/goods_69_361365_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "00",
-     "img": "img/GU_361365_00.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361365/chip/goods_00_361365_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "03",
-     "img": "img/GU_361365_03.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361365/chip/goods_03_361365_chip.jpg",
+     "code": "01",
+     "img": "img/GU_362074_01.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362074/chip/goods_01_362074_chip.jpg",
      "src": "flat"
     },
     {
      "code": "09",
-     "img": "img/GU_361365_09.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361365/chip/goods_09_361365_chip.jpg",
+     "img": "img/GU_362074_09.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362074/chip/goods_09_362074_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
+   "id": "GU_362774",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "ドルマンスリーブストライプシャツ(2027年度春商品)",
+   "kind": "top",
+   "category": "シャツ・ブラウス",
+   "price": 2990,
+   "url": "https://www.gu-global.com/jp/ja/products/E362774-000/00",
+   "meas": {
+    "topFrac": 0.1582,
+    "hemFrac": 0.4895
+   },
+   "modelCm": 170.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "11",
+     "img": "img/GU_362774_11.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362774/chip/goods_11_362774_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "41",
+     "img": "img/GU_362774_41.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362774/chip/goods_41_362774_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "61",
+     "img": "img/GU_362774_61.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362774/chip/goods_61_362774_chip.jpg",
      "src": "flat"
     }
    ]
@@ -3208,72 +3316,6 @@
      "img": "img/GU_358738_01.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/358738/chip/goods_01_358738_chip.jpg",
      "src": "flat"
-    }
-   ]
-  },
-  {
-   "id": "GU_359811",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "シアードルマンスリーブシャツ",
-   "kind": "top",
-   "category": "シャツ・ブラウス",
-   "price": 1990,
-   "url": "https://www.gu-global.com/jp/ja/products/E359811-000/00",
-   "meas": null,
-   "modelCm": 173.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "12",
-     "img": "img/GU_359811_12.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/359811/chip/goods_12_359811_chip.jpg",
-     "src": "model"
-    },
-    {
-     "code": "68",
-     "img": "img/GU_359811_68.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/359811/chip/goods_68_359811_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "01",
-     "img": "img/GU_359811_01.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/359811/chip/goods_01_359811_chip.jpg",
-     "src": "model"
-    },
-    {
-     "code": "09",
-     "img": "img/GU_359811_09.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/359811/chip/goods_09_359811_chip.jpg",
-     "src": "model"
-    }
-   ]
-  },
-  {
-   "id": "GU_358737",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "ドレープフレアシャツ(半袖)",
-   "kind": "top",
-   "category": "シャツ・ブラウス",
-   "price": 990,
-   "url": "https://www.gu-global.com/jp/ja/products/E358737-000/00",
-   "meas": null,
-   "modelCm": 172.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "42",
-     "img": "img/GU_358737_42.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/358737/chip/goods_42_358737_chip.jpg",
-     "src": "model"
-    },
-    {
-     "code": "00",
-     "img": "img/GU_358737_00.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/358737/chip/goods_00_358737_chip.jpg",
-     "src": "model"
     }
    ]
   },
@@ -3938,6 +3980,30 @@
    ]
   },
   {
+   "id": "GU_361204",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "ジャンパーミニワンピース(ノースリーブ)",
+   "kind": "dress",
+   "category": "ワンピース",
+   "price": 990,
+   "url": "https://www.gu-global.com/jp/ja/products/E361204-000/00",
+   "meas": {
+    "topFrac": 0.158,
+    "hemFrac": 0.598
+   },
+   "modelCm": 175.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "69",
+     "img": "img/GU_361204_69.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361204/chip/goods_69_361204_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
    "id": "GU_362134",
    "brand": "GU",
    "brandLabel": "GU",
@@ -4134,36 +4200,6 @@
      "code": "08",
      "img": "img/GU_360800_08.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360800/chip/goods_08_360800_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
-   "id": "GU_362204",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "レースアシンメトリーヘムチュニック",
-   "kind": "dress",
-   "category": "ワンピース",
-   "price": 1990,
-   "url": "https://www.gu-global.com/jp/ja/products/E362204-000/00",
-   "meas": {
-    "topFrac": 0.2102,
-    "hemFrac": 0.9513
-   },
-   "modelCm": 169.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "01",
-     "img": "img/GU_362204_01.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362204/chip/goods_01_362204_chip.jpg",
-     "src": "model"
-    },
-    {
-     "code": "09",
-     "img": "img/GU_362204_09.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362204/chip/goods_09_362204_chip.jpg",
      "src": "flat"
     }
    ]
