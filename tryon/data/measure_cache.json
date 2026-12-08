@@ -3099,5 +3099,17 @@
   },
   "modelCm": 170.0,
   "modelSize": "M"
+ },
+ "UQ_479617": {
+  "v": 2,
+  "meas": {
+   "topFrac": 0.5068,
+   "hemFrac": 0.9325
+  },
+  "src": {
+   "09": "flat"
+  },
+  "modelCm": 171.0,
+  "modelSize": "M"
  }
 }
