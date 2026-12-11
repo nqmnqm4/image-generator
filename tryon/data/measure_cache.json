@@ -3202,5 +3202,33 @@
   },
   "modelCm": 171.0,
   "modelSize": "M"
+ },
+ "GU_361041": {
+  "v": 2,
+  "meas": {
+   "topFrac": 0.4277,
+   "hemFrac": 0.9506
+  },
+  "src": {
+   "30": "flat",
+   "38": "flat",
+   "69": "flat"
+  },
+  "modelCm": 170.0,
+  "modelSize": "M"
+ },
+ "GU_362544": {
+  "v": 2,
+  "meas": {
+   "topFrac": 0.4275,
+   "hemFrac": 0.9521
+  },
+  "src": {
+   "64": "flat",
+   "68": "flat",
+   "09": "flat"
+  },
+  "modelCm": 170.0,
+  "modelSize": "M"
  }
 }
