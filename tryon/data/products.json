@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 18:23",
+ "updated": "2026-12-12 18:41",
  "products": [
   {
    "id": "UQ_469871",
@@ -501,12 +501,6 @@
    "modelSize": "L",
    "colors": [
     {
-     "code": "16",
-     "img": "img/UQ_489508_16.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/489508/chip/goods_16_489508_chip.jpg",
-     "src": "flat"
-    },
-    {
      "code": "64",
      "img": "img/UQ_489508_64.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/489508/chip/goods_64_489508_chip.jpg",
@@ -864,9 +858,9 @@
    "modelSize": "M",
    "colors": [
     {
-     "code": "19",
-     "img": "img/UQ_487598_19.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487598/chip/goods_19_487598_chip.jpg",
+     "code": "51",
+     "img": "img/UQ_487598_51.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487598/chip/goods_51_487598_chip.jpg",
      "src": "flat"
     },
     {
@@ -1041,6 +1035,12 @@
      "src": "flat"
     },
     {
+     "code": "34",
+     "img": "img/UQ_469411_34.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469411/chip/goods_34_469411_chip.jpg",
+     "src": "flat"
+    },
+    {
      "code": "58",
      "img": "img/UQ_469411_58.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469411/chip/goods_58_469411_chip.jpg",
@@ -1050,12 +1050,6 @@
      "code": "62",
      "img": "img/UQ_469411_62.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469411/chip/goods_62_469411_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "66",
-     "img": "img/UQ_469411_66.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469411/chip/goods_66_469411_chip.jpg",
      "src": "flat"
     }
    ]
@@ -1086,30 +1080,6 @@
      "code": "69",
      "img": "img/UQ_491608_69.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/491608/chip/goods_69_491608_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
-   "id": "UQ_489100",
-   "brand": "UQ",
-   "brandLabel": "UNIQLO",
-   "name": "メリノペプラムカーディガン",
-   "kind": "top",
-   "category": "ニット",
-   "price": 12900,
-   "url": "https://www.uniqlo.com/jp/ja/products/E489100-000/00",
-   "meas": {
-    "topFrac": 0.1528,
-    "hemFrac": 0.452
-   },
-   "modelCm": 175.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "08",
-     "img": "img/UQ_489100_08.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/489100/chip/goods_08_489100_chip.jpg",
      "src": "flat"
     }
    ]
@@ -1194,6 +1164,30 @@
      "code": "08",
      "img": "img/UQ_485321_08.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/485321/chip/goods_08_485321_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
+   "id": "UQ_491606",
+   "brand": "UQ",
+   "brandLabel": "UNIQLO",
+   "name": "3Dメリノブレンドリブポロセーター",
+   "kind": "top",
+   "category": "ニット",
+   "price": 1990,
+   "url": "https://www.uniqlo.com/jp/ja/products/E491606-000/00",
+   "meas": {
+    "topFrac": 0.1576,
+    "hemFrac": 0.4412
+   },
+   "modelCm": 176.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "69",
+     "img": "img/UQ_491606_69.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/491606/chip/goods_69_491606_chip.jpg",
      "src": "flat"
     }
    ]
@@ -1643,6 +1637,30 @@
    ]
   },
   {
+   "id": "UQ_484820",
+   "brand": "UQ",
+   "brandLabel": "UNIQLO",
+   "name": "ティアードマキシスカート/丈短め",
+   "kind": "bottom",
+   "category": "スカート・ワンピース",
+   "price": 1990,
+   "url": "https://www.uniqlo.com/jp/ja/products/E484820-000/00",
+   "meas": {
+    "topFrac": 0.3931,
+    "hemFrac": 0.9128
+   },
+   "modelCm": 160.0,
+   "modelSize": "S",
+   "colors": [
+    {
+     "code": "00",
+     "img": "img/UQ_484820_00.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/484820/chip/goods_00_484820_chip.jpg",
+     "src": "model"
+    }
+   ]
+  },
+  {
    "id": "UQ_488934",
    "brand": "UQ",
    "brandLabel": "UNIQLO",
@@ -1716,42 +1734,6 @@
      "code": "68",
      "img": "img/UQ_487352_68.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487352/chip/goods_68_487352_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
-   "id": "UQ_492483",
-   "brand": "UQ",
-   "brandLabel": "UNIQLO",
-   "name": "フリーススカート",
-   "kind": "bottom",
-   "category": "スカート・ワンピース",
-   "price": 3990,
-   "url": "https://www.uniqlo.com/jp/ja/products/E492483-000/00",
-   "meas": {
-    "topFrac": 0.4416,
-    "hemFrac": 0.7564
-   },
-   "modelCm": 169.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "69",
-     "img": "img/UQ_492483_69.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/492483/chip/goods_69_492483_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "07",
-     "img": "img/UQ_492483_07.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/492483/chip/goods_07_492483_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "09",
-     "img": "img/UQ_492483_09.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/492483/chip/goods_09_492483_chip.jpg",
      "src": "flat"
     }
    ]
@@ -2851,12 +2833,6 @@
      "img": "img/GU_358273_30.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/358273/chip/goods_30_358273_chip.jpg",
      "src": "model"
-    },
-    {
-     "code": "03",
-     "img": "img/GU_358273_03.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/358273/chip/goods_03_358273_chip.jpg",
-     "src": "flat"
     },
     {
      "code": "09",
@@ -4022,30 +3998,6 @@
    ]
   },
   {
-   "id": "GU_360859",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "スキッパーシャツワンピース",
-   "kind": "dress",
-   "category": "ワンピース",
-   "price": 990,
-   "url": "https://www.gu-global.com/jp/ja/products/E360859-000/00",
-   "meas": {
-    "topFrac": 0.1556,
-    "hemFrac": 0.7964
-   },
-   "modelCm": 170.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "09",
-     "img": "img/GU_360859_09.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360859/chip/goods_09_360859_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
    "id": "GU_361267",
    "brand": "GU",
    "brandLabel": "GU",
@@ -4149,6 +4101,36 @@
      "code": "08",
      "img": "img/GU_360800_08.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360800/chip/goods_08_360800_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
+   "id": "GU_362204",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "レースアシンメトリーヘムチュニック",
+   "kind": "dress",
+   "category": "ワンピース",
+   "price": 1990,
+   "url": "https://www.gu-global.com/jp/ja/products/E362204-000/00",
+   "meas": {
+    "topFrac": 0.2102,
+    "hemFrac": 0.9513
+   },
+   "modelCm": 169.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "01",
+     "img": "img/GU_362204_01.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362204/chip/goods_01_362204_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "09",
+     "img": "img/GU_362204_09.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362204/chip/goods_09_362204_chip.jpg",
      "src": "flat"
     }
    ]
