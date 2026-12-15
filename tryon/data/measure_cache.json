@@ -416,7 +416,10 @@
    "16": "model",
    "38": "flat",
    "55": "flat",
-   "65": "model"
+   "65": "model",
+   "69": "flat",
+   "01": "flat",
+   "03": "flat"
   },
   "modelCm": 170.0,
   "modelSize": "M"
