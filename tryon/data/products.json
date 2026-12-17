@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 09:12",
+ "updated": "2026-12-18 07:11",
  "products": [
   {
    "id": "UQ_478577",
@@ -95,7 +95,7 @@
    "name": "シームレスダウンショートコート",
    "kind": "top",
    "category": "アウター",
-   "price": 17900,
+   "price": 14900,
    "url": "https://www.uniqlo.com/jp/ja/products/E481137-000/00",
    "meas": {
     "topFrac": 0.1352,
@@ -521,7 +521,7 @@
    "name": "ソフトニットフリースクルーネックT",
    "kind": "top",
    "category": "Tシャツ・スウェット",
-   "price": 1990,
+   "price": 1290,
    "url": "https://www.uniqlo.com/jp/ja/products/E470143-000/00",
    "meas": null,
    "modelCm": 176.0,
@@ -572,7 +572,7 @@
    "name": "ソフトニットフリースハイネックT",
    "kind": "top",
    "category": "Tシャツ・スウェット",
-   "price": 1290,
+   "price": 1990,
    "url": "https://www.uniqlo.com/jp/ja/products/E487593-000/00",
    "meas": null,
    "modelCm": 175.0,
@@ -746,7 +746,7 @@
    "name": "ファーリーフリースフルジップジャケット",
    "kind": "top",
    "category": "Tシャツ・スウェット",
-   "price": 2990,
+   "price": 1990,
    "url": "https://www.uniqlo.com/jp/ja/products/E449753-000/00",
    "meas": null,
    "modelCm": 173.0,
@@ -791,27 +791,6 @@
    ]
   },
   {
-   "id": "UQ_487598",
-   "brand": "UQ",
-   "brandLabel": "UNIQLO",
-   "name": "ファーリーフリースフルジップジャケット/ユニクロ 京都・オンライン限定色",
-   "kind": "top",
-   "category": "Tシャツ・スウェット",
-   "price": 2990,
-   "url": "https://www.uniqlo.com/jp/ja/products/E487598-000/00",
-   "meas": null,
-   "modelCm": 173.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "70",
-     "img": "img/UQ_487598_70.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487598/chip/goods_70_487598_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
    "id": "UQ_488723",
    "brand": "UQ",
    "brandLabel": "UNIQLO",
@@ -837,6 +816,57 @@
      "code": "39",
      "img": "img/UQ_488723_39.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488723/chip/goods_39_488723_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
+   "id": "UQ_488302",
+   "brand": "UQ",
+   "brandLabel": "UNIQLO",
+   "name": "ボアフリースリラックスカーディガン",
+   "kind": "top",
+   "category": "Tシャツ・スウェット",
+   "price": 2990,
+   "url": "https://www.uniqlo.com/jp/ja/products/E488302-000/00",
+   "meas": null,
+   "modelCm": 173.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "38",
+     "img": "img/UQ_488302_38.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488302/chip/goods_38_488302_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "58",
+     "img": "img/UQ_488302_58.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488302/chip/goods_58_488302_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "01",
+     "img": "img/UQ_488302_01.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488302/chip/goods_01_488302_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "02",
+     "img": "img/UQ_488302_02.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488302/chip/goods_02_488302_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "08",
+     "img": "img/UQ_488302_08.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488302/chip/goods_08_488302_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "09",
+     "img": "img/UQ_488302_09.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488302/chip/goods_09_488302_chip.jpg",
      "src": "flat"
     }
    ]
@@ -941,7 +971,7 @@
    "name": "メリノリブタートルネックセーター",
    "kind": "top",
    "category": "ニット",
-   "price": 2990,
+   "price": 3990,
    "url": "https://www.uniqlo.com/jp/ja/products/E450514-000/00",
    "meas": null,
    "modelCm": 174.0,
@@ -2159,7 +2189,7 @@
    "name": "パフィータッチニットオーバーサイズハイネックセーター",
    "kind": "top",
    "category": "ニット",
-   "price": 1990,
+   "price": 1490,
    "url": "https://www.gu-global.com/jp/ja/products/E360547-000/00",
    "meas": null,
    "modelCm": 175.0,
