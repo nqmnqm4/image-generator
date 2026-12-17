@@ -3375,5 +3375,32 @@
   },
   "modelCm": 170.0,
   "modelSize": "M"
+ },
+ "UQ_488795": {
+  "v": 2,
+  "meas": {
+   "topFrac": 0.1601,
+   "hemFrac": 0.411
+  },
+  "src": {
+   "18": "flat",
+   "58": "flat"
+  },
+  "modelCm": 171.0,
+  "modelSize": "M"
+ },
+ "GU_362573": {
+  "v": 2,
+  "meas": {
+   "topFrac": 0.4443,
+   "hemFrac": 0.8957
+  },
+  "src": {
+   "71": "model",
+   "01": "model",
+   "09": "model"
+  },
+  "modelCm": 170.0,
+  "modelSize": "M"
  }
 }
