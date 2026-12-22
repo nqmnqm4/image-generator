@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 06:42",
+ "updated": "2026-12-22 09:43",
  "products": [
   {
    "id": "UQ_478577",
@@ -74,12 +74,6 @@
    "modelCm": 180.0,
    "modelSize": "L",
    "colors": [
-    {
-     "code": "68",
-     "img": "img/UQ_478578_68.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/478578/chip/goods_68_478578_chip.jpg",
-     "src": "flat"
-    },
     {
      "code": "00",
      "img": "img/UQ_478578_00.webp",
@@ -866,6 +860,87 @@
    ]
   },
   {
+   "id": "UQ_491678",
+   "brand": "UQ",
+   "brandLabel": "UNIQLO",
+   "name": "3Dリブボートネックセーターウォッシャブル",
+   "kind": "top",
+   "category": "ニット",
+   "price": 2990,
+   "url": "https://www.uniqlo.com/jp/ja/products/E491678-000/00",
+   "meas": {
+    "topFrac": 0.1633,
+    "hemFrac": 0.4348
+   },
+   "modelCm": 175.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "18",
+     "img": "img/UQ_491678_18.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/491678/chip/goods_18_491678_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "34",
+     "img": "img/UQ_491678_34.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/491678/chip/goods_34_491678_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "68",
+     "img": "img/UQ_491678_68.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/491678/chip/goods_68_491678_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "01",
+     "img": "img/UQ_491678_01.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/491678/chip/goods_01_491678_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "03",
+     "img": "img/UQ_491678_03.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/491678/chip/goods_03_491678_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "09",
+     "img": "img/UQ_491678_09.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/491678/chip/goods_09_491678_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
+   "id": "UQ_485321",
+   "brand": "UQ",
+   "brandLabel": "UNIQLO",
+   "name": "3Dメリノブレンドリブポロセーター",
+   "kind": "top",
+   "category": "ニット",
+   "price": 1990,
+   "url": "https://www.uniqlo.com/jp/ja/products/E485321-000/00",
+   "meas": null,
+   "modelCm": 174.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "14",
+     "img": "img/UQ_485321_14.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/485321/chip/goods_14_485321_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "08",
+     "img": "img/UQ_485321_08.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/485321/chip/goods_08_485321_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
    "id": "UQ_469410",
    "brand": "UQ",
    "brandLabel": "UNIQLO",
@@ -965,7 +1040,7 @@
    "name": "メリノリブタートルネックセーター",
    "kind": "top",
    "category": "ニット",
-   "price": 3990,
+   "price": 2990,
    "url": "https://www.uniqlo.com/jp/ja/products/E450514-000/00",
    "meas": null,
    "modelCm": 174.0,
@@ -1041,6 +1116,12 @@
      "src": "flat"
     },
     {
+     "code": "34",
+     "img": "img/UQ_469411_34.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469411/chip/goods_34_469411_chip.jpg",
+     "src": "flat"
+    },
+    {
      "code": "58",
      "img": "img/UQ_469411_58.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469411/chip/goods_58_469411_chip.jpg",
@@ -1050,12 +1131,6 @@
      "code": "62",
      "img": "img/UQ_469411_62.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469411/chip/goods_62_469411_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "66",
-     "img": "img/UQ_469411_66.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469411/chip/goods_66_469411_chip.jpg",
      "src": "flat"
     }
    ]
@@ -1122,63 +1197,6 @@
      "code": "06",
      "img": "img/UQ_488528_06.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488528/chip/goods_06_488528_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
-   "id": "UQ_485321",
-   "brand": "UQ",
-   "brandLabel": "UNIQLO",
-   "name": "3Dメリノブレンドリブポロセーター",
-   "kind": "top",
-   "category": "ニット",
-   "price": 1990,
-   "url": "https://www.uniqlo.com/jp/ja/products/E485321-000/00",
-   "meas": null,
-   "modelCm": 174.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "14",
-     "img": "img/UQ_485321_14.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/485321/chip/goods_14_485321_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "08",
-     "img": "img/UQ_485321_08.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/485321/chip/goods_08_485321_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
-   "id": "UQ_491086",
-   "brand": "UQ",
-   "brandLabel": "UNIQLO",
-   "name": "メリノブレンドヘンリーネックセーター",
-   "kind": "top",
-   "category": "ニット",
-   "price": 1990,
-   "url": "https://www.uniqlo.com/jp/ja/products/E491086-000/00",
-   "meas": {
-    "topFrac": 0.1725,
-    "hemFrac": 0.4201
-   },
-   "modelCm": 173.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "69",
-     "img": "img/UQ_491086_69.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/491086/chip/goods_69_491086_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "08",
-     "img": "img/UQ_491086_08.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/491086/chip/goods_08_491086_chip.jpg",
      "src": "flat"
     }
    ]
@@ -1490,30 +1508,6 @@
    ]
   },
   {
-   "id": "UQ_489360",
-   "brand": "UQ",
-   "brandLabel": "UNIQLO",
-   "name": "レーヨンプリントロングスカート",
-   "kind": "bottom",
-   "category": "スカート・ワンピース",
-   "price": 5990,
-   "url": "https://www.uniqlo.com/jp/ja/products/E489360-000/00",
-   "meas": {
-    "topFrac": 0.4021,
-    "hemFrac": 0.8976
-   },
-   "modelCm": 175.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "09",
-     "img": "img/UQ_489360_09.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/489360/chip/goods_09_489360_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
    "id": "UQ_489549",
    "brand": "UQ",
    "brandLabel": "UNIQLO",
@@ -1697,37 +1691,25 @@
    ]
   },
   {
-   "id": "UQ_492483",
+   "id": "UQ_489360",
    "brand": "UQ",
    "brandLabel": "UNIQLO",
-   "name": "フリーススカート",
+   "name": "レーヨンプリントロングスカート",
    "kind": "bottom",
    "category": "スカート・ワンピース",
-   "price": 2990,
-   "url": "https://www.uniqlo.com/jp/ja/products/E492483-000/00",
+   "price": 5990,
+   "url": "https://www.uniqlo.com/jp/ja/products/E489360-000/00",
    "meas": {
-    "topFrac": 0.4416,
-    "hemFrac": 0.7564
+    "topFrac": 0.4021,
+    "hemFrac": 0.8976
    },
-   "modelCm": 169.0,
+   "modelCm": 175.0,
    "modelSize": "M",
    "colors": [
     {
-     "code": "69",
-     "img": "img/UQ_492483_69.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/492483/chip/goods_69_492483_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "07",
-     "img": "img/UQ_492483_07.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/492483/chip/goods_07_492483_chip.jpg",
-     "src": "flat"
-    },
-    {
      "code": "09",
-     "img": "img/UQ_492483_09.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/492483/chip/goods_09_492483_chip.jpg",
+     "img": "img/UQ_489360_09.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/489360/chip/goods_09_489360_chip.jpg",
      "src": "flat"
     }
    ]
@@ -1761,6 +1743,33 @@
      "code": "09",
      "img": "img/UQ_488008_09.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488008/chip/goods_09_488008_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
+   "id": "UQ_494841",
+   "brand": "UQ",
+   "brandLabel": "UNIQLO",
+   "name": "プリーツスコート",
+   "kind": "bottom",
+   "category": "スカート・ワンピース",
+   "price": 2990,
+   "url": "https://www.uniqlo.com/jp/ja/products/E494841-000/00",
+   "meas": null,
+   "modelCm": 175.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "19",
+     "img": "img/UQ_494841_19.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/494841/chip/goods_19_494841_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "68",
+     "img": "img/UQ_494841_68.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/494841/chip/goods_68_494841_chip.jpg",
      "src": "flat"
     }
    ]
@@ -1802,7 +1811,7 @@
    "name": "ウォームパデッドフライトジャケット",
    "kind": "top",
    "category": "アウター",
-   "price": 6990,
+   "price": 4990,
    "url": "https://www.gu-global.com/jp/ja/products/E360954-000/00",
    "meas": {
     "topFrac": 0.1653,
@@ -1907,7 +1916,7 @@
    "name": "パデッドスタンドカラーブルゾン",
    "kind": "top",
    "category": "アウター",
-   "price": 5990,
+   "price": 4990,
    "url": "https://www.gu-global.com/jp/ja/products/E362897-000/00",
    "meas": {
     "topFrac": 0.1396,
@@ -2144,7 +2153,7 @@
    "name": "パフィータッチニットボーダークルーネックカーディガン",
    "kind": "top",
    "category": "ニット",
-   "price": 1290,
+   "price": 990,
    "url": "https://www.gu-global.com/jp/ja/products/E360837-000/00",
    "meas": {
     "topFrac": 0.0654,
@@ -2360,6 +2369,51 @@
    ]
   },
   {
+   "id": "GU_362048",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "リブスリムフィットT(長袖)",
+   "kind": "top",
+   "category": "Tシャツ",
+   "price": 1290,
+   "url": "https://www.gu-global.com/jp/ja/products/E362048-000/00",
+   "meas": null,
+   "modelCm": 174.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "15",
+     "img": "img/GU_362048_15.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362048/chip/goods_15_362048_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "61",
+     "img": "img/GU_362048_61.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362048/chip/goods_61_362048_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "01",
+     "img": "img/GU_362048_01.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362048/chip/goods_01_362048_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "03",
+     "img": "img/GU_362048_03.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362048/chip/goods_03_362048_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "09",
+     "img": "img/GU_362048_09.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362048/chip/goods_09_362048_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
    "id": "GU_358176",
    "brand": "GU",
    "brandLabel": "GU",
@@ -2406,51 +2460,6 @@
      "code": "51",
      "img": "img/GU_358176_51.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/358176/chip/goods_51_358176_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
-   "id": "GU_362048",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "リブスリムフィットT(長袖)",
-   "kind": "top",
-   "category": "Tシャツ",
-   "price": 1290,
-   "url": "https://www.gu-global.com/jp/ja/products/E362048-000/00",
-   "meas": null,
-   "modelCm": 174.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "15",
-     "img": "img/GU_362048_15.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362048/chip/goods_15_362048_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "61",
-     "img": "img/GU_362048_61.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362048/chip/goods_61_362048_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "01",
-     "img": "img/GU_362048_01.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362048/chip/goods_01_362048_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "03",
-     "img": "img/GU_362048_03.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362048/chip/goods_03_362048_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "09",
-     "img": "img/GU_362048_09.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362048/chip/goods_09_362048_chip.jpg",
      "src": "flat"
     }
    ]
@@ -2684,7 +2693,7 @@
    "name": "スウェットパーカ by rokh",
    "kind": "top",
    "category": "スウェット",
-   "price": 1990,
+   "price": 1290,
    "url": "https://www.gu-global.com/jp/ja/products/E361685-000/00",
    "meas": {
     "topFrac": 0.1262,
@@ -2765,7 +2774,7 @@
    "name": "スムーススウェットフルジップパーカ",
    "kind": "top",
    "category": "スウェット",
-   "price": 2990,
+   "price": 2490,
    "url": "https://www.gu-global.com/jp/ja/products/E360575-000/00",
    "meas": {
     "topFrac": 0.1469,
@@ -3098,7 +3107,7 @@
    "name": "ドルマンスリーブチェックシャツ",
    "kind": "top",
    "category": "シャツ・ブラウス",
-   "price": 1990,
+   "price": 1490,
    "url": "https://www.gu-global.com/jp/ja/products/E360864-000/00",
    "meas": {
     "topFrac": 0.1491,
@@ -3194,6 +3203,27 @@
    ]
   },
   {
+   "id": "GU_357534",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "オックスフォードショートシャツ",
+   "kind": "top",
+   "category": "シャツ・ブラウス",
+   "price": 1990,
+   "url": "https://www.gu-global.com/jp/ja/products/E357534-000/00",
+   "meas": null,
+   "modelCm": null,
+   "modelSize": null,
+   "colors": [
+    {
+     "code": "01",
+     "img": "img/GU_357534_01.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/357534/chip/goods_01_357534_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
    "id": "GU_361711",
    "brand": "GU",
    "brandLabel": "GU",
@@ -3225,27 +3255,6 @@
      "code": "08",
      "img": "img/GU_361711_08.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361711/chip/goods_08_361711_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
-   "id": "GU_357534",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "オックスフォードショートシャツ",
-   "kind": "top",
-   "category": "シャツ・ブラウス",
-   "price": 1990,
-   "url": "https://www.gu-global.com/jp/ja/products/E357534-000/00",
-   "meas": null,
-   "modelCm": null,
-   "modelSize": null,
-   "colors": [
-    {
-     "code": "01",
-     "img": "img/GU_357534_01.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/357534/chip/goods_01_357534_chip.jpg",
      "src": "flat"
     }
    ]
@@ -4046,7 +4055,7 @@
    "name": "スウェットオーバーサイズチュニック",
    "kind": "dress",
    "category": "ワンピース",
-   "price": 2990,
+   "price": 1990,
    "url": "https://www.gu-global.com/jp/ja/products/E361267-000/00",
    "meas": {
     "topFrac": 0.1775,
@@ -4118,7 +4127,7 @@
    "name": "ボーダーオーバーサイズニットチュニック",
    "kind": "dress",
    "category": "ワンピース",
-   "price": 790,
+   "price": 590,
    "url": "https://www.gu-global.com/jp/ja/products/E360800-000/00",
    "meas": {
     "topFrac": 0.178,

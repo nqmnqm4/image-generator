@@ -3503,5 +3503,35 @@
   },
   "modelCm": 174.0,
   "modelSize": "M"
+ },
+ "UQ_491678": {
+  "v": 2,
+  "meas": {
+   "topFrac": 0.1633,
+   "hemFrac": 0.4348
+  },
+  "src": {
+   "18": "flat",
+   "34": "flat",
+   "68": "flat",
+   "01": "flat",
+   "03": "flat",
+   "09": "flat"
+  },
+  "modelCm": 175.0,
+  "modelSize": "M"
+ },
+ "UQ_494841": {
+  "v": 2,
+  "meas": {
+   "topFrac": 0.3607,
+   "hemFrac": 0.5647
+  },
+  "src": {
+   "19": "flat",
+   "68": "flat"
+  },
+  "modelCm": 175.0,
+  "modelSize": "M"
  }
 }
