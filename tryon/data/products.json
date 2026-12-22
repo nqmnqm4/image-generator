@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 09:43",
+ "updated": "2026-12-23 08:13",
  "products": [
   {
    "id": "UQ_478577",
@@ -863,7 +863,7 @@
    "id": "UQ_491678",
    "brand": "UQ",
    "brandLabel": "UNIQLO",
-   "name": "3Dリブボートネックセーターウォッシャブル",
+   "name": "3Dリブボートネックセーター/ウォッシャブル",
    "kind": "top",
    "category": "ニット",
    "price": 2990,
@@ -1233,12 +1233,6 @@
      "code": "08",
      "img": "img/UQ_487183_08.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487183/chip/goods_08_487183_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "09",
-     "img": "img/UQ_487183_09.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487183/chip/goods_09_487183_chip.jpg",
      "src": "flat"
     }
    ]
@@ -3193,12 +3187,6 @@
      "img": "img/GU_360853_69.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360853/chip/goods_69_360853_chip.jpg",
      "src": "flat"
-    },
-    {
-     "code": "09",
-     "img": "img/GU_360853_09.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360853/chip/goods_09_360853_chip.jpg",
-     "src": "flat"
     }
    ]
   },
@@ -3657,12 +3645,6 @@
      "code": "01",
      "img": "img/GU_361214_01.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361214/chip/goods_01_361214_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "08",
-     "img": "img/GU_361214_08.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361214/chip/goods_08_361214_chip.jpg",
      "src": "flat"
     }
    ]
