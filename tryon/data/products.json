@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 08:05",
+ "updated": "2026-12-25 08:03",
  "products": [
   {
    "id": "UQ_478577",
@@ -89,7 +89,7 @@
    "name": "シームレスダウンショートコート",
    "kind": "top",
    "category": "アウター",
-   "price": 14900,
+   "price": 17900,
    "url": "https://www.uniqlo.com/jp/ja/products/E481137-000/00",
    "meas": {
     "topFrac": 0.1352,
@@ -215,7 +215,7 @@
    "name": "ノンキルトダウンショートコート",
    "kind": "top",
    "category": "アウター",
-   "price": 9990,
+   "price": 7990,
    "url": "https://www.uniqlo.com/jp/ja/products/E487425-000/00",
    "meas": {
     "topFrac": 0.1312,
@@ -464,7 +464,7 @@
    "name": "ソフトニットフリースクルーネックT",
    "kind": "top",
    "category": "Tシャツ・スウェット",
-   "price": 1290,
+   "price": 1990,
    "url": "https://www.uniqlo.com/jp/ja/products/E470143-000/00",
    "meas": null,
    "modelCm": 176.0,
@@ -515,7 +515,7 @@
    "name": "ソフトニットフリースハイネックT",
    "kind": "top",
    "category": "Tシャツ・スウェット",
-   "price": 1990,
+   "price": 1290,
    "url": "https://www.uniqlo.com/jp/ja/products/E487593-000/00",
    "meas": null,
    "modelCm": 175.0,
@@ -953,7 +953,7 @@
    "name": "メリノリブタートルネックセーター",
    "kind": "top",
    "category": "ニット",
-   "price": 2990,
+   "price": 1990,
    "url": "https://www.uniqlo.com/jp/ja/products/E450514-000/00",
    "meas": null,
    "modelCm": 174.0,
@@ -1071,12 +1071,6 @@
      "src": "flat"
     },
     {
-     "code": "34",
-     "img": "img/UQ_469411_34.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469411/chip/goods_34_469411_chip.jpg",
-     "src": "flat"
-    },
-    {
      "code": "58",
      "img": "img/UQ_469411_58.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469411/chip/goods_58_469411_chip.jpg",
@@ -1086,6 +1080,12 @@
      "code": "62",
      "img": "img/UQ_469411_62.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469411/chip/goods_62_469411_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "66",
+     "img": "img/UQ_469411_66.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/469411/chip/goods_66_469411_chip.jpg",
      "src": "flat"
     }
    ]
@@ -1121,37 +1121,40 @@
    ]
   },
   {
-   "id": "UQ_488528",
+   "id": "UQ_493666",
    "brand": "UQ",
    "brandLabel": "UNIQLO",
-   "name": "メリノシルククルーネックカーディガン",
+   "name": "メリノシルクカーディガン",
    "kind": "top",
    "category": "ニット",
-   "price": 4990,
-   "url": "https://www.uniqlo.com/jp/ja/products/E488528-000/00",
-   "meas": {
-    "topFrac": 0.1721,
-    "hemFrac": 0.4203
-   },
-   "modelCm": 172.0,
+   "price": 8990,
+   "url": "https://www.uniqlo.com/jp/ja/products/E493666-000/00",
+   "meas": null,
+   "modelCm": 173.0,
    "modelSize": "M",
    "colors": [
     {
-     "code": "41",
-     "img": "img/UQ_488528_41.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488528/chip/goods_41_488528_chip.jpg",
+     "code": "32",
+     "img": "img/UQ_493666_32.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/493666/chip/goods_32_493666_chip.jpg",
      "src": "flat"
     },
     {
-     "code": "64",
-     "img": "img/UQ_488528_64.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488528/chip/goods_64_488528_chip.jpg",
+     "code": "71",
+     "img": "img/UQ_493666_71.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/493666/chip/goods_71_493666_chip.jpg",
      "src": "flat"
     },
     {
-     "code": "06",
-     "img": "img/UQ_488528_06.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488528/chip/goods_06_488528_chip.jpg",
+     "code": "01",
+     "img": "img/UQ_493666_01.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/493666/chip/goods_01_493666_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "08",
+     "img": "img/UQ_493666_08.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/493666/chip/goods_08_493666_chip.jpg",
      "src": "flat"
     }
    ]
@@ -1730,7 +1733,7 @@
    "name": "スーパーウォームパデッドコート",
    "kind": "top",
    "category": "アウター",
-   "price": 8990,
+   "price": 6990,
    "url": "https://www.gu-global.com/jp/ja/products/E360956-000/00",
    "meas": {
     "topFrac": 0.131,
@@ -1796,7 +1799,7 @@
    "name": "ウォームパデッドブルゾン",
    "kind": "top",
    "category": "アウター",
-   "price": 5990,
+   "price": 3990,
    "url": "https://www.gu-global.com/jp/ja/products/E360434-000/00",
    "meas": null,
    "modelCm": 175.0,
@@ -1829,7 +1832,7 @@
    "name": "コージーメルトンショートフーディコート",
    "kind": "top",
    "category": "アウター",
-   "price": 3990,
+   "price": 5990,
    "url": "https://www.gu-global.com/jp/ja/products/E360435-000/00",
    "meas": {
     "topFrac": 0.1303,
@@ -1885,30 +1888,6 @@
      "img": "img/GU_362897_09.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362897/chip/goods_09_362897_chip.jpg",
      "src": "flat"
-    }
-   ]
-  },
-  {
-   "id": "GU_357678",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "ウォームパデッドステッチレスコート",
-   "kind": "top",
-   "category": "アウター",
-   "price": 2990,
-   "url": "https://www.gu-global.com/jp/ja/products/E357678-000/00",
-   "meas": {
-    "topFrac": 0.1459,
-    "hemFrac": 0.5437
-   },
-   "modelCm": 174.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "30",
-     "img": "img/GU_357678_30.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/357678/chip/goods_30_357678_chip.jpg",
-     "src": "model"
     }
    ]
   },
@@ -1976,6 +1955,39 @@
    ]
   },
   {
+   "id": "GU_360533",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "ウォームパデッドパーカ",
+   "kind": "top",
+   "category": "アウター",
+   "price": 3990,
+   "url": "https://www.gu-global.com/jp/ja/products/E360533-000/00",
+   "meas": null,
+   "modelCm": 175.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "30",
+     "img": "img/GU_360533_30.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360533/chip/goods_30_360533_chip.jpg",
+     "src": "model"
+    },
+    {
+     "code": "38",
+     "img": "img/GU_360533_38.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360533/chip/goods_38_360533_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "09",
+     "img": "img/GU_360533_09.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360533/chip/goods_09_360533_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
    "id": "GU_360805",
    "brand": "GU",
    "brandLabel": "GU",
@@ -2027,7 +2039,7 @@
    "name": "パフィータッチニットクルーネックカーディガン",
    "kind": "top",
    "category": "ニット",
-   "price": 2990,
+   "price": 1990,
    "url": "https://www.gu-global.com/jp/ja/products/E360549-000/00",
    "meas": null,
    "modelCm": 169.0,
@@ -2066,13 +2078,100 @@
    ]
   },
   {
+   "id": "GU_360801",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "スウェットライクニットオーバーサイズセーター",
+   "kind": "top",
+   "category": "ニット",
+   "price": 2490,
+   "url": "https://www.gu-global.com/jp/ja/products/E360801-000/00",
+   "meas": null,
+   "modelCm": 174.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "12",
+     "img": "img/GU_360801_12.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360801/chip/goods_12_360801_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "30",
+     "img": "img/GU_360801_30.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360801/chip/goods_30_360801_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "55",
+     "img": "img/GU_360801_55.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360801/chip/goods_55_360801_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "62",
+     "img": "img/GU_360801_62.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360801/chip/goods_62_360801_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "66",
+     "img": "img/GU_360801_66.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360801/chip/goods_66_360801_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "04",
+     "img": "img/GU_360801_04.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360801/chip/goods_04_360801_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
+   "id": "GU_362341",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "ウォッシャブルニットジャケット",
+   "kind": "top",
+   "category": "ニット",
+   "price": 2990,
+   "url": "https://www.gu-global.com/jp/ja/products/E362341-000/00",
+   "meas": {
+    "topFrac": 0.1538,
+    "hemFrac": 0.439
+   },
+   "modelCm": 172.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "30",
+     "img": "img/GU_362341_30.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362341/chip/goods_30_362341_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "60",
+     "img": "img/GU_362341_60.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362341/chip/goods_60_362341_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "69",
+     "img": "img/GU_362341_69.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362341/chip/goods_69_362341_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
    "id": "GU_361379",
    "brand": "GU",
    "brandLabel": "GU",
    "name": "パフィータッチニットアーガイルクルーネックカーディガン",
    "kind": "top",
    "category": "ニット",
-   "price": 2990,
+   "price": 1990,
    "url": "https://www.gu-global.com/jp/ja/products/E361379-000/00",
    "meas": {
     "topFrac": 0.1577,
@@ -2171,7 +2270,7 @@
    "name": "パフィータッチニットオーバーサイズハイネックセーター",
    "kind": "top",
    "category": "ニット",
-   "price": 1490,
+   "price": 1990,
    "url": "https://www.gu-global.com/jp/ja/products/E360547-000/00",
    "meas": null,
    "modelCm": 175.0,
@@ -2205,72 +2304,6 @@
      "code": "08",
      "img": "img/GU_360547_08.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360547/chip/goods_08_360547_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
-   "id": "GU_360799",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "フェザーヤーンボートネックセーター",
-   "kind": "top",
-   "category": "ニット",
-   "price": 1290,
-   "url": "https://www.gu-global.com/jp/ja/products/E360799-000/00",
-   "meas": {
-    "topFrac": 0.1465,
-    "hemFrac": 0.4751
-   },
-   "modelCm": 175.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "30",
-     "img": "img/GU_360799_30.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360799/chip/goods_30_360799_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "62",
-     "img": "img/GU_360799_62.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360799/chip/goods_62_360799_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "08",
-     "img": "img/GU_360799_08.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360799/chip/goods_08_360799_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
-   "id": "GU_361673",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "フェザーヤーンボーダーセーター",
-   "kind": "top",
-   "category": "ニット",
-   "price": 1290,
-   "url": "https://www.gu-global.com/jp/ja/products/E361673-000/00",
-   "meas": {
-    "topFrac": 0.1358,
-    "hemFrac": 0.4767
-   },
-   "modelCm": 169.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "48",
-     "img": "img/GU_361673_48.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361673/chip/goods_48_361673_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "69",
-     "img": "img/GU_361673_69.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361673/chip/goods_69_361673_chip.jpg",
      "src": "flat"
     }
    ]
@@ -2594,7 +2627,7 @@
    "name": "ウォームリブタートルネックT(長袖)",
    "kind": "top",
    "category": "Tシャツ",
-   "price": 1290,
+   "price": 990,
    "url": "https://www.gu-global.com/jp/ja/products/E360579-000/00",
    "meas": {
     "topFrac": 0.1351,
@@ -2678,7 +2711,7 @@
    "name": "スウェットバルーンスリーブフルジップパーカ(スーパーオーバーサイズフィット)",
    "kind": "top",
    "category": "スウェット",
-   "price": 3990,
+   "price": 2990,
    "url": "https://www.gu-global.com/jp/ja/products/E361784-000/00",
    "meas": null,
    "modelCm": 168.0,
@@ -2867,7 +2900,7 @@
    "name": "ヘビーウェイトスウェットコクーンフルジップパーカ(オーバーサイズフィット)",
    "kind": "top",
    "category": "スウェット",
-   "price": 3990,
+   "price": 2990,
    "url": "https://www.gu-global.com/jp/ja/products/E360454-000/00",
    "meas": null,
    "modelCm": 174.0,
@@ -3239,7 +3272,7 @@
    "name": "チノタックバレルパンツ",
    "kind": "bottom",
    "category": "パンツ",
-   "price": 2490,
+   "price": 2990,
    "url": "https://www.gu-global.com/jp/ja/products/E361024-000/00",
    "meas": {
     "topFrac": 0.4219,
@@ -3353,169 +3386,13 @@
    ]
   },
   {
-   "id": "GU_360654",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "タックワイドパンツ",
-   "kind": "bottom",
-   "category": "パンツ",
-   "price": 2990,
-   "url": "https://www.gu-global.com/jp/ja/products/E360654-000/00",
-   "meas": {
-    "topFrac": 0.4549,
-    "hemFrac": 0.976
-   },
-   "modelCm": 170.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "18",
-     "img": "img/GU_360654_18.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360654/chip/goods_18_360654_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "32",
-     "img": "img/GU_360654_32.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360654/chip/goods_32_360654_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "01",
-     "img": "img/GU_360654_01.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360654/chip/goods_01_360654_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "02",
-     "img": "img/GU_360654_02.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360654/chip/goods_02_360654_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "08",
-     "img": "img/GU_360654_08.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360654/chip/goods_08_360654_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "09",
-     "img": "img/GU_360654_09.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360654/chip/goods_09_360654_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
-   "id": "GU_360655",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "タックワイドパンツ(丈長め)",
-   "kind": "bottom",
-   "category": "パンツ",
-   "price": 2990,
-   "url": "https://www.gu-global.com/jp/ja/products/E360655-000/00",
-   "meas": {
-    "topFrac": 0.4239,
-    "hemFrac": 0.9851
-   },
-   "modelCm": 175.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "18",
-     "img": "img/GU_360655_18.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360655/chip/goods_18_360655_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "32",
-     "img": "img/GU_360655_32.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360655/chip/goods_32_360655_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "01",
-     "img": "img/GU_360655_01.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360655/chip/goods_01_360655_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "02",
-     "img": "img/GU_360655_02.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360655/chip/goods_02_360655_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "08",
-     "img": "img/GU_360655_08.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360655/chip/goods_08_360655_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "09",
-     "img": "img/GU_360655_09.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360655/chip/goods_09_360655_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
-   "id": "GU_362188",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "タックワイドパンツ(丈短め)",
-   "kind": "bottom",
-   "category": "パンツ",
-   "price": 2990,
-   "url": "https://www.gu-global.com/jp/ja/products/E362188-000/00",
-   "meas": {
-    "topFrac": 0.4047,
-    "hemFrac": 0.9405
-   },
-   "modelCm": 160.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "18",
-     "img": "img/GU_362188_18.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362188/chip/goods_18_362188_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "01",
-     "img": "img/GU_362188_01.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362188/chip/goods_01_362188_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "02",
-     "img": "img/GU_362188_02.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362188/chip/goods_02_362188_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "08",
-     "img": "img/GU_362188_08.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362188/chip/goods_08_362188_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "09",
-     "img": "img/GU_362188_09.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362188/chip/goods_09_362188_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
    "id": "GU_360647",
    "brand": "GU",
    "brandLabel": "GU",
    "name": "3Dバレルジーンズ",
    "kind": "bottom",
    "category": "パンツ",
-   "price": 2990,
+   "price": 2490,
    "url": "https://www.gu-global.com/jp/ja/products/E360647-000/00",
    "meas": {
     "topFrac": 0.4647,
@@ -3569,7 +3446,7 @@
    "name": "3Dバレルジーンズ(丈短め)",
    "kind": "bottom",
    "category": "パンツ",
-   "price": 2990,
+   "price": 2490,
    "url": "https://www.gu-global.com/jp/ja/products/E361214-000/00",
    "meas": {
     "topFrac": 0.4158,
@@ -3606,6 +3483,138 @@
      "code": "01",
      "img": "img/GU_361214_01.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361214/chip/goods_01_361214_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
+   "id": "GU_361016",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "3Dバレルジーンズ(丈長め)",
+   "kind": "bottom",
+   "category": "パンツ",
+   "price": 2490,
+   "url": "https://www.gu-global.com/jp/ja/products/E361016-000/00",
+   "meas": {
+    "topFrac": 0.4108,
+    "hemFrac": 0.9735
+   },
+   "modelCm": 172.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "37",
+     "img": "img/GU_361016_37.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361016/chip/goods_37_361016_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "64",
+     "img": "img/GU_361016_64.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361016/chip/goods_64_361016_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "68",
+     "img": "img/GU_361016_68.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361016/chip/goods_68_361016_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "69",
+     "img": "img/GU_361016_69.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361016/chip/goods_69_361016_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "01",
+     "img": "img/GU_361016_01.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361016/chip/goods_01_361016_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "08",
+     "img": "img/GU_361016_08.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361016/chip/goods_08_361016_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
+   "id": "GU_361797",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "バレルユーティリティジーンズ by rokh",
+   "kind": "bottom",
+   "category": "パンツ",
+   "price": 1990,
+   "url": "https://www.gu-global.com/jp/ja/products/E361797-000/00",
+   "meas": {
+    "topFrac": 0.4514,
+    "hemFrac": 0.961
+   },
+   "modelCm": 175.0,
+   "modelSize": "L",
+   "colors": [
+    {
+     "code": "65",
+     "img": "img/GU_361797_65.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361797/chip/goods_65_361797_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
+   "id": "GU_360654",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "タックワイドパンツ",
+   "kind": "bottom",
+   "category": "パンツ",
+   "price": 2990,
+   "url": "https://www.gu-global.com/jp/ja/products/E360654-000/00",
+   "meas": {
+    "topFrac": 0.4549,
+    "hemFrac": 0.976
+   },
+   "modelCm": 170.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "18",
+     "img": "img/GU_360654_18.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360654/chip/goods_18_360654_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "32",
+     "img": "img/GU_360654_32.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360654/chip/goods_32_360654_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "01",
+     "img": "img/GU_360654_01.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360654/chip/goods_01_360654_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "02",
+     "img": "img/GU_360654_02.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360654/chip/goods_02_360654_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "08",
+     "img": "img/GU_360654_08.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360654/chip/goods_08_360654_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "09",
+     "img": "img/GU_360654_09.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360654/chip/goods_09_360654_chip.jpg",
      "src": "flat"
     }
    ]
@@ -3679,6 +3688,42 @@
      "img": "img/GU_362190_08.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362190/chip/goods_08_362190_chip.jpg",
      "src": "flat"
+    }
+   ]
+  },
+  {
+   "id": "GU_362573",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "フリルティアードロングスカート",
+   "kind": "bottom",
+   "category": "スカート",
+   "price": 2990,
+   "url": "https://www.gu-global.com/jp/ja/products/E362573-000/00",
+   "meas": {
+    "topFrac": 0.4443,
+    "hemFrac": 0.8957
+   },
+   "modelCm": 170.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "71",
+     "img": "img/GU_362573_71.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362573/chip/goods_71_362573_chip.jpg",
+     "src": "model"
+    },
+    {
+     "code": "01",
+     "img": "img/GU_362573_01.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362573/chip/goods_01_362573_chip.jpg",
+     "src": "model"
+    },
+    {
+     "code": "09",
+     "img": "img/GU_362573_09.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362573/chip/goods_09_362573_chip.jpg",
+     "src": "model"
     }
    ]
   },
@@ -3769,42 +3814,6 @@
      "img": "img/GU_361462_09.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361462/chip/goods_09_361462_chip.jpg",
      "src": "flat"
-    }
-   ]
-  },
-  {
-   "id": "GU_362573",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "フリルティアードロングスカート",
-   "kind": "bottom",
-   "category": "スカート",
-   "price": 2990,
-   "url": "https://www.gu-global.com/jp/ja/products/E362573-000/00",
-   "meas": {
-    "topFrac": 0.4443,
-    "hemFrac": 0.8957
-   },
-   "modelCm": 170.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "71",
-     "img": "img/GU_362573_71.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362573/chip/goods_71_362573_chip.jpg",
-     "src": "model"
-    },
-    {
-     "code": "01",
-     "img": "img/GU_362573_01.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362573/chip/goods_01_362573_chip.jpg",
-     "src": "model"
-    },
-    {
-     "code": "09",
-     "img": "img/GU_362573_09.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362573/chip/goods_09_362573_chip.jpg",
-     "src": "model"
     }
    ]
   },
