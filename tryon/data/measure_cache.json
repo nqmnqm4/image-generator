@@ -1692,7 +1692,9 @@
   "src": {
    "39": "flat",
    "57": "flat",
-   "09": "flat"
+   "09": "flat",
+   "40": "flat",
+   "69": "flat"
   },
   "modelCm": 170.0,
   "modelSize": "M"
@@ -3609,6 +3611,44 @@
    "69": "flat"
   },
   "modelCm": 172.0,
+  "modelSize": "M"
+ },
+ "UQ_491575": {
+  "v": 2,
+  "meas": {
+   "topFrac": 0.1754,
+   "hemFrac": 0.4681
+  },
+  "src": {
+   "12": "flat",
+   "30": "flat"
+  },
+  "modelCm": 176.0,
+  "modelSize": "L"
+ },
+ "UQ_491576": {
+  "v": 2,
+  "meas": {
+   "topFrac": 0.1665,
+   "hemFrac": 0.5079
+  },
+  "src": {
+   "62": "model"
+  },
+  "modelCm": 171.0,
+  "modelSize": "M"
+ },
+ "UQ_496784": {
+  "v": 2,
+  "meas": {
+   "topFrac": 0.1542,
+   "hemFrac": 0.4662
+  },
+  "src": {
+   "10": "flat",
+   "00": "flat"
+  },
+  "modelCm": 173.0,
   "modelSize": "M"
  }
 }
