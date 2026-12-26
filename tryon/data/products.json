@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 08:04",
+ "updated": "2026-12-27 06:58",
  "products": [
   {
    "id": "UQ_478577",
@@ -103,6 +103,12 @@
      "img": "img/UQ_481137_69.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/481137/chip/goods_69_481137_chip.jpg",
      "src": "flat"
+    },
+    {
+     "code": "06",
+     "img": "img/UQ_481137_06.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/481137/chip/goods_06_481137_chip.jpg",
+     "src": "model"
     },
     {
      "code": "09",
@@ -623,30 +629,6 @@
    ]
   },
   {
-   "id": "UQ_484336",
-   "brand": "UQ",
-   "brandLabel": "UNIQLO",
-   "name": "ソフトニットフリースモックネックT",
-   "kind": "top",
-   "category": "Tシャツ・スウェット",
-   "price": 1290,
-   "url": "https://www.uniqlo.com/jp/ja/products/E484336-000/00",
-   "meas": {
-    "topFrac": 0.1333,
-    "hemFrac": 0.4616
-   },
-   "modelCm": 172.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "19",
-     "img": "img/UQ_484336_19.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/484336/chip/goods_19_484336_chip.jpg",
-     "src": "model"
-    }
-   ]
-  },
-  {
    "id": "UQ_495636",
    "brand": "UQ",
    "brandLabel": "UNIQLO",
@@ -763,12 +745,6 @@
      "img": "img/UQ_488723_37.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488723/chip/goods_37_488723_chip.jpg",
      "src": "flat"
-    },
-    {
-     "code": "39",
-     "img": "img/UQ_488723_39.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488723/chip/goods_39_488723_chip.jpg",
-     "src": "flat"
     }
    ]
   },
@@ -819,6 +795,48 @@
      "code": "09",
      "img": "img/UQ_488302_09.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488302/chip/goods_09_488302_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
+   "id": "UQ_487594",
+   "brand": "UQ",
+   "brandLabel": "UNIQLO",
+   "name": "ボアフリースコンビネーションジャケット",
+   "kind": "top",
+   "category": "Tシャツ・スウェット",
+   "price": 2990,
+   "url": "https://www.uniqlo.com/jp/ja/products/E487594-000/00",
+   "meas": {
+    "topFrac": 0.1456,
+    "hemFrac": 0.469
+   },
+   "modelCm": 176.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "18",
+     "img": "img/UQ_487594_18.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487594/chip/goods_18_487594_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "69",
+     "img": "img/UQ_487594_69.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487594/chip/goods_69_487594_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "01",
+     "img": "img/UQ_487594_01.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487594/chip/goods_01_487594_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "09",
+     "img": "img/UQ_487594_09.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487594/chip/goods_09_487594_chip.jpg",
      "src": "flat"
     }
    ]
@@ -890,12 +908,6 @@
    "modelCm": 174.0,
    "modelSize": "M",
    "colors": [
-    {
-     "code": "14",
-     "img": "img/UQ_485321_14.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/485321/chip/goods_14_485321_chip.jpg",
-     "src": "flat"
-    },
     {
      "code": "08",
      "img": "img/UQ_485321_08.webp",
@@ -3761,36 +3773,6 @@
    ]
   },
   {
-   "id": "GU_362043",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "デニムスカート by rokh",
-   "kind": "bottom",
-   "category": "スカート",
-   "price": 1490,
-   "url": "https://www.gu-global.com/jp/ja/products/E362043-000/00",
-   "meas": {
-    "topFrac": 0.2577,
-    "hemFrac": 0.9238
-   },
-   "modelCm": 175.0,
-   "modelSize": "L",
-   "colors": [
-    {
-     "code": "63",
-     "img": "img/GU_362043_63.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362043/chip/goods_63_362043_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "08",
-     "img": "img/GU_362043_08.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362043/chip/goods_08_362043_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
    "id": "GU_361303",
    "brand": "GU",
    "brandLabel": "GU",
@@ -3913,6 +3895,36 @@
      "img": "img/GU_362571_01.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362571/chip/goods_01_362571_chip.jpg",
      "src": "model"
+    }
+   ]
+  },
+  {
+   "id": "GU_361455",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "ランダムプリーツスカート",
+   "kind": "bottom",
+   "category": "スカート",
+   "price": 2990,
+   "url": "https://www.gu-global.com/jp/ja/products/E361455-000/00",
+   "meas": {
+    "topFrac": 0.3579,
+    "hemFrac": 0.7943
+   },
+   "modelCm": 172.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "38",
+     "img": "img/GU_361455_38.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361455/chip/goods_38_361455_chip.jpg",
+     "src": "model"
+    },
+    {
+     "code": "09",
+     "img": "img/GU_361455_09.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/361455/chip/goods_09_361455_chip.jpg",
+     "src": "flat"
     }
    ]
   },
