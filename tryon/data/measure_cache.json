@@ -3650,5 +3650,18 @@
   },
   "modelCm": 173.0,
   "modelSize": "M"
+ },
+ "GU_361029": {
+  "v": 2,
+  "meas": {
+   "topFrac": 0.3843,
+   "hemFrac": 0.7302
+  },
+  "src": {
+   "08": "flat",
+   "09": "flat"
+  },
+  "modelCm": 171.0,
+  "modelSize": "M"
  }
 }
