@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 07:23",
+ "updated": "2026-12-29 10:58",
  "products": [
   {
    "id": "UQ_478577",
@@ -1372,12 +1372,6 @@
      "img": "img/UQ_489382_03.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/489382/chip/goods_03_489382_chip.jpg",
      "src": "flat"
-    },
-    {
-     "code": "09",
-     "img": "img/UQ_489382_09.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/489382/chip/goods_09_489382_chip.jpg",
-     "src": "flat"
     }
    ]
   },
@@ -1925,6 +1919,30 @@
    ]
   },
   {
+   "id": "GU_357678",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "ウォームパデッドステッチレスコート",
+   "kind": "top",
+   "category": "アウター",
+   "price": 2990,
+   "url": "https://www.gu-global.com/jp/ja/products/E357678-000/00",
+   "meas": {
+    "topFrac": 0.1459,
+    "hemFrac": 0.5437
+   },
+   "modelCm": 174.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "30",
+     "img": "img/GU_357678_30.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/357678/chip/goods_30_357678_chip.jpg",
+     "src": "model"
+    }
+   ]
+  },
+  {
    "id": "GU_360954",
    "brand": "GU",
    "brandLabel": "GU",
@@ -1989,36 +2007,6 @@
      "code": "69",
      "img": "img/GU_362509_69.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362509/chip/goods_69_362509_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
-   "id": "GU_360953",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "パデッドショートブルゾン",
-   "kind": "top",
-   "category": "アウター",
-   "price": 1990,
-   "url": "https://www.gu-global.com/jp/ja/products/E360953-000/00",
-   "meas": {
-    "topFrac": 0.1343,
-    "hemFrac": 0.4669
-   },
-   "modelCm": 173.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "56",
-     "img": "img/GU_360953_56.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360953/chip/goods_56_360953_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "69",
-     "img": "img/GU_360953_69.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360953/chip/goods_69_360953_chip.jpg",
      "src": "flat"
     }
    ]
