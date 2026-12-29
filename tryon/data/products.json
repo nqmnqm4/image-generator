@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 10:58",
+ "updated": "2026-12-30 08:45",
  "products": [
   {
    "id": "UQ_478577",
@@ -275,30 +275,6 @@
    ]
   },
   {
-   "id": "UQ_489406",
-   "brand": "UQ",
-   "brandLabel": "UNIQLO",
-   "name": "フランネルボクシーシャツ",
-   "kind": "top",
-   "category": "シャツ・ブラウス",
-   "price": 1290,
-   "url": "https://www.uniqlo.com/jp/ja/products/E489406-000/00",
-   "meas": {
-    "topFrac": 0.158,
-    "hemFrac": 0.6232
-   },
-   "modelCm": 176.0,
-   "modelSize": "L",
-   "colors": [
-    {
-     "code": "30",
-     "img": "img/UQ_489406_30.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/489406/chip/goods_30_489406_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
    "id": "UQ_488559",
    "brand": "UQ",
    "brandLabel": "UNIQLO",
@@ -467,13 +443,43 @@
    ]
   },
   {
+   "id": "UQ_496785",
+   "brand": "UQ",
+   "brandLabel": "UNIQLO",
+   "name": "コットンボリュームスリーブシャツ/ストライプ",
+   "kind": "top",
+   "category": "シャツ・ブラウス",
+   "price": 3990,
+   "url": "https://www.uniqlo.com/jp/ja/products/E496785-000/00",
+   "meas": {
+    "topFrac": 0.1559,
+    "hemFrac": 0.4736
+   },
+   "modelCm": 174.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "51",
+     "img": "img/UQ_496785_51.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/496785/chip/goods_51_496785_chip.jpg",
+     "src": "model"
+    },
+    {
+     "code": "01",
+     "img": "img/UQ_496785_01.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/496785/chip/goods_01_496785_chip.jpg",
+     "src": "model"
+    }
+   ]
+  },
+  {
    "id": "UQ_470143",
    "brand": "UQ",
    "brandLabel": "UNIQLO",
    "name": "ソフトニットフリースクルーネックT",
    "kind": "top",
    "category": "Tシャツ・スウェット",
-   "price": 1290,
+   "price": 1990,
    "url": "https://www.uniqlo.com/jp/ja/products/E470143-000/00",
    "meas": null,
    "modelCm": 176.0,
@@ -524,7 +530,7 @@
    "name": "ソフトニットフリースハイネックT",
    "kind": "top",
    "category": "Tシャツ・スウェット",
-   "price": 1990,
+   "price": 1290,
    "url": "https://www.uniqlo.com/jp/ja/products/E487593-000/00",
    "meas": null,
    "modelCm": 175.0,
@@ -674,7 +680,7 @@
    "name": "ファーリーフリースフルジップジャケット",
    "kind": "top",
    "category": "Tシャツ・スウェット",
-   "price": 2990,
+   "price": 1990,
    "url": "https://www.uniqlo.com/jp/ja/products/E449753-000/00",
    "meas": null,
    "modelCm": 173.0,
@@ -1610,6 +1616,27 @@
    ]
   },
   {
+   "id": "UQ_488089",
+   "brand": "UQ",
+   "brandLabel": "UNIQLO",
+   "name": "シャーリングスカート",
+   "kind": "bottom",
+   "category": "スカート・ワンピース",
+   "price": 990,
+   "url": "https://www.uniqlo.com/jp/ja/products/E488089-000/00",
+   "meas": null,
+   "modelCm": 177.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "15",
+     "img": "img/UQ_488089_15.webp",
+     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488089/chip/goods_15_488089_chip.jpg",
+     "src": "model"
+    }
+   ]
+  },
+  {
    "id": "UQ_489000",
    "brand": "UQ",
    "brandLabel": "UNIQLO",
@@ -1656,12 +1683,6 @@
      "code": "40",
      "img": "img/UQ_487352_40.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487352/chip/goods_40_487352_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "68",
-     "img": "img/UQ_487352_68.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/487352/chip/goods_68_487352_chip.jpg",
      "src": "flat"
     }
    ]
@@ -1719,33 +1740,6 @@
      "code": "09",
      "img": "img/UQ_488008_09.webp",
      "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/488008/chip/goods_09_488008_chip.jpg",
-     "src": "flat"
-    }
-   ]
-  },
-  {
-   "id": "UQ_494841",
-   "brand": "UQ",
-   "brandLabel": "UNIQLO",
-   "name": "プリーツスコート",
-   "kind": "bottom",
-   "category": "スカート・ワンピース",
-   "price": 2990,
-   "url": "https://www.uniqlo.com/jp/ja/products/E494841-000/00",
-   "meas": null,
-   "modelCm": 175.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "19",
-     "img": "img/UQ_494841_19.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/494841/chip/goods_19_494841_chip.jpg",
-     "src": "flat"
-    },
-    {
-     "code": "68",
-     "img": "img/UQ_494841_68.webp",
-     "chip": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/494841/chip/goods_68_494841_chip.jpg",
      "src": "flat"
     }
    ]
@@ -1919,30 +1913,6 @@
    ]
   },
   {
-   "id": "GU_357678",
-   "brand": "GU",
-   "brandLabel": "GU",
-   "name": "ウォームパデッドステッチレスコート",
-   "kind": "top",
-   "category": "アウター",
-   "price": 2990,
-   "url": "https://www.gu-global.com/jp/ja/products/E357678-000/00",
-   "meas": {
-    "topFrac": 0.1459,
-    "hemFrac": 0.5437
-   },
-   "modelCm": 174.0,
-   "modelSize": "M",
-   "colors": [
-    {
-     "code": "30",
-     "img": "img/GU_357678_30.webp",
-     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/357678/chip/goods_30_357678_chip.jpg",
-     "src": "model"
-    }
-   ]
-  },
-  {
    "id": "GU_360954",
    "brand": "GU",
    "brandLabel": "GU",
@@ -2007,6 +1977,36 @@
      "code": "69",
      "img": "img/GU_362509_69.webp",
      "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/362509/chip/goods_69_362509_chip.jpg",
+     "src": "flat"
+    }
+   ]
+  },
+  {
+   "id": "GU_360953",
+   "brand": "GU",
+   "brandLabel": "GU",
+   "name": "パデッドショートブルゾン",
+   "kind": "top",
+   "category": "アウター",
+   "price": 1290,
+   "url": "https://www.gu-global.com/jp/ja/products/E360953-000/00",
+   "meas": {
+    "topFrac": 0.1343,
+    "hemFrac": 0.4669
+   },
+   "modelCm": 173.0,
+   "modelSize": "M",
+   "colors": [
+    {
+     "code": "56",
+     "img": "img/GU_360953_56.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360953/chip/goods_56_360953_chip.jpg",
+     "src": "flat"
+    },
+    {
+     "code": "69",
+     "img": "img/GU_360953_69.webp",
+     "chip": "https://image.uniqlo.com/GU/ST3/AsianCommon/imagesgoods/360953/chip/goods_69_360953_chip.jpg",
      "src": "flat"
     }
    ]
